@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: run test cases
-        run: eco "Run The cases"
+        run: echo "Run The cases"
   deploy:
     runs-on: ubuntu-latest
     steps:
