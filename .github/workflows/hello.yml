@@ -9,7 +9,6 @@ on:
 jobs:
   say-hello:
     runs-on: ubuntu-latest
-
     steps:
       - name: Say hello to everyone
         run: echo "Code and Cofee"
