@@ -1,9 +1,18 @@
 #workflow
 #Shoul hHave Name
+name: Hello
 
+on:
+  workflow_dispatch:
 #jobs
 #should be inside the work flow
+jobs:
+  say-hello:
+    runs-on: ubuntu-latest
 
+    steps:
+      - name: Say hello to everyone
+        run: echo "Code and Cofee"
 #Steps
 #should be inside the Job
 
