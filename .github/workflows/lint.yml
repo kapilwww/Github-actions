@@ -1,0 +1,12 @@
+name: Auto Linter
+
+on: 
+  push:
+   paths: "*.py"
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Clones
+        uses: actions/Checkout@v7
