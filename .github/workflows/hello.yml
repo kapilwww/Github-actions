@@ -2,7 +2,7 @@
 #Shoul hHave Name
 name: Hello
 
-on:
+"on":
   workflow_dispatch:
 #jobs
 #should be inside the work flow
