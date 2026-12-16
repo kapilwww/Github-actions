@@ -1,0 +1,14 @@
+name: Student Marks
+
+on:
+  push:
+    paths: 'app2.py'
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout/clone
+        run: actions/checkout@v7
+      - name: Linter install
+        run: pip install ruff
