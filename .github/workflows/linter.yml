@@ -8,7 +8,7 @@ jobs:
   code:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Clones
+      - name: Checkout/Clone the code
         uses: actions/Checkout@v7
         
       - name: Install Linter
