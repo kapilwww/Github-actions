@@ -9,6 +9,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout/clone
-        run: actions/checkout@v7
+        uses: actions/checkout@v7
       - name: Linter install
         run: pip install ruff
