@@ -1,5 +1,5 @@
 
-# Student Marks Calcu
+# Student Marks Calculator
 
 name = input("Enter student name: ")
 
